@@ -64,5 +64,170 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Senlo is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://senlo.io/
+Senlo is a customer engagement and lifecycle email platform for SaaS products. It connects to Stripe or Paddle and sends ready-written automated emails for ending trials, failed payments, cancellations and win-back, sent from the customer's own domain, with a visual email editor, multi-step automations, team alerts in Slack, Discord and Telegram, a developer API for sending your own events, an MCP server for building with AI agents such as Claude, ChatGPT and Cursor, and an open-source self-hostable edition on GitHub.
+
+**Areas:** Company · Email · Customer Engagement · Lifecycle Email · Billing Emails · Email Automation · SaaS · MCP · Open Source
+
+## Senlo on APIs.io
+
+Everything profiled for Senlo is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/senlo-io/](https://apis.io/providers/senlo-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (15)
+
+- [Senlo MCP Server](https://apis.io/apis/senlo-io/senlo-mcp-server/) — Remote MCP server for coding agents (Claude, ChatGPT, Cursor) to build templates and automations in Senlo. Senlo Cloud uses OAuth sign-in with workspace…
+- [Senlo Automation Runs API](https://apis.io/apis/senlo-io/senlo-io-automation-runs-api/) — The Automation Runs API from Senlo, for automation runs.
+- [Senlo Emails API](https://apis.io/apis/senlo-io/senlo-io-emails-api/) — Send one transactional email from a trigger.
+- [Senlo Guide API](https://apis.io/apis/senlo-io/senlo-io-guide-api/) — The Guide API from Senlo, for guide.
+- [Senlo Me API](https://apis.io/apis/senlo-io/senlo-io-me-api/) — The Me API from Senlo, for me.
+- [Senlo Openapi.json API](https://apis.io/apis/senlo-io/senlo-io-openapi-json-api/) — The Openapi.json API from Senlo, for openapi.json.
+- [Senlo Provider webhooks API](https://apis.io/apis/senlo-io/senlo-io-provider-webhooks-api/) — Endpoints your delivery provider calls with delivery, bounce and complaint events.
+- [Senlo Segments API](https://apis.io/apis/senlo-io/senlo-io-segments-api/) — The Segments API from Senlo, for segments.
+- [Senlo Automations API](https://apis.io/apis/senlo-io/senlo-io-senlo-automations-api/) — The Automations API from Senlo, for automations.
+- [Senlo Events API](https://apis.io/apis/senlo-io/senlo-io-senlo-events-api/) — The Events API from Senlo, for events.
+- [Senlo Automations API](https://apis.io/apis/senlo-io/senlo-io-senlo-public-automations-api/) — The Automations API from Senlo, for automations.
+- [Senlo Events API](https://apis.io/apis/senlo-io/senlo-io-senlo-public-events-api/) — The Events API from Senlo, for events.
+- [Senlo Templates API](https://apis.io/apis/senlo-io/senlo-io-templates-api/) — The Templates API from Senlo, for templates.
+- [Senlo Triggers API](https://apis.io/apis/senlo-io/senlo-io-triggers-api/) — The Triggers API from Senlo, for triggers.
+- [Senlo Unsubscribe API](https://apis.io/apis/senlo-io/senlo-io-unsubscribe-api/) — Endpoints recipients reach from the links Senlo puts in every email.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Senlo Agentic Access](https://apis.io/agentic-access/senlo-io/senlo-io-agentic-access/)
+
+#### JSON Schema (11)
+
+The data models the API reads and writes.
+
+- [AutomationAbTests](https://apis.io/schemas/senlo-io/senlo-io-automation-ab-tests/)
+- [AutomationRun](https://apis.io/schemas/senlo-io/senlo-io-automation-run/)
+- [AutomationStats](https://apis.io/schemas/senlo-io/senlo-io-automation-stats/)
+- [Contact](https://apis.io/schemas/senlo-io/senlo-io-contact/)
+- [Event](https://apis.io/schemas/senlo-io/senlo-io-event/)
+- [EventRequest](https://apis.io/schemas/senlo-io/senlo-io-event-request/)
+- [Segment](https://apis.io/schemas/senlo-io/senlo-io-segment/)
+- [SegmentWithWarnings](https://apis.io/schemas/senlo-io/senlo-io-segment-with-warnings/)
+- [TriggeredEmailRequest](https://apis.io/schemas/senlo-io/senlo-io-triggered-email-request/)
+- [WorkflowExport](https://apis.io/schemas/senlo-io/senlo-io-workflow-export/)
+- [WorkflowRef](https://apis.io/schemas/senlo-io/senlo-io-workflow-ref/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Senlo Io Context](https://apis.io/jsonld/senlo-io/senlo-io-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Senlo Api V1 Overlay](https://apis.io/overlays/senlo-io/senlo-io-api-v1-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Senlo API Rules](https://apis.io/rules/senlo-io/senlo-io-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Senlo Authentication](https://apis.io/security/senlo-io/senlo-io-authentication/)
+- [Senlo Domain Security](https://apis.io/security/senlo-io/senlo-io-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Senlo Plans Pricing](https://apis.io/plans/senlo-io/senlo-io-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Senlo Rate Limits](https://apis.io/rate-limits/senlo-io/senlo-io-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://senlo.io/)
+- [Documentation](https://senlo.io/docs)
+- [Getting started](https://senlo.io/docs/getting-started/quickstart)
+- [API reference](https://senlo.io/docs/api-reference)
+- [Pricing](https://senlo.io/pricing)
+- [Blog](https://senlo.io/blog)
+- [Terms of service](https://senlo.io/terms)
+- [Privacy policy](https://senlo.io/privacy)
+
+## API Evangelist rating
+
+**Kin Score 61.1** — strong · rubric 0.42.1 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 67.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 43.3 |
+| Developer ergonomics | 62.1 |
+| Access clarity | 48.5 |
+
+**Agent readiness 52.5** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | yes |
+| Delegated Identity | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+
+**Regulatory alignment 18.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/senlo-io/](https://apis.io/providers/senlo-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Senlo: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/senlo-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
